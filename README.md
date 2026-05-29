@@ -1,2 +1,2 @@
-# easybar
+# Easybar
 Drinkrecept
